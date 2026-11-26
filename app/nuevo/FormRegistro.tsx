@@ -14,7 +14,7 @@ export function FormRegistro() {
       {estado.errores.length > 0 && (
         <ul className="mensaje error" role="alert">{estado.errores.map((e) => <li key={e}>{e}</li>)}</ul>
       )}
-      <label>Referencia (sin nombres reales)<input name="referencia" defaultValue={v.referencia} maxLength={60} placeholder="Cliente de prueba" /></label>
+      <label>Referencia del cliente<input name="referencia" defaultValue={v.referencia} maxLength={60} placeholder="Alias, por ejemplo Cliente C" /></label>
       <label>Servicio
         <select name="servicio" key={v.servicio} defaultValue={v.servicio ?? ""}><option value="" disabled>Elige…</option>{SERVICIOS.map((s) => <option key={s}>{s}</option>)}</select>
       </label>

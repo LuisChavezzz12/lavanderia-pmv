@@ -9,10 +9,11 @@ export const dynamic = "force-dynamic";
 
 function Tarjeta({ p }: { p: Pedido }) {
   return (
-    <li className="tarjeta">
-      <div className="fila"><strong className="folio">{p.folio}</strong><Estado estado={p.estado} /></div>
-      <p><b>Ubicación:</b> {p.ubicacion} · {p.referencia}</p>
-      <Link className="boton secundario" href={`/pedido/${p.folio}`}>Ver detalle</Link>
+    <li>
+      <Link className="tarjeta enlace" href={`/pedido/${p.folio}`}>
+        <span className="fila"><strong className="folio">{p.folio}</strong><Estado estado={p.estado} /></span>
+        <span className="ayuda">{p.ubicacion} · {p.referencia}</span>
+      </Link>
     </li>
   );
 }

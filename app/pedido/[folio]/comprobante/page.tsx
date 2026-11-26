@@ -13,7 +13,7 @@ export default async function Comprobante({ params }: { params: Promise<{ folio:
     <>
       <Link href={`/pedido/${p.folio}`}>← Volver al pedido</Link>
       <section className="tarjeta comprobante">
-        <p>Comprobante de demostración · sin validez comercial</p>
+        <p>Comprobante de pedido</p>
         <h1>{p.folio}</h1>
         <p>{p.referencia}</p>
         <p>{p.servicio} · {p.cantidad} {p.unidad}</p>

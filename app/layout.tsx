@@ -1,9 +1,10 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { VERSION } from "../lib/tipos.ts";
+import { Nav } from "./components/Nav.tsx";
 import "./estilos.css";
 
-export const metadata: Metadata = { title: "Pedidos · Uso del personal", description: "PMV académico con datos ficticios" };
+export const metadata: Metadata = { title: "Pedidos · Uso del personal", description: "Gestión y seguimiento de pedidos de lavandería" };
 export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#0f3d3a" };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
@@ -12,14 +13,10 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <body>
         <header className="barra">
           <Link href="/" className="marca"><strong>Pedidos</strong><span>Uso del personal</span></Link>
-          <nav>
-            <Link href="/">Buscar</Link>
-            <Link href="/nuevo">Nuevo</Link>
-            <Link href="/prueba">Prueba</Link>
-          </nav>
+          <Nav />
         </header>
         <main>{children}</main>
-        <footer>PMV académico · Bina 15 · versión {VERSION} · Datos ficticios, no capturar datos reales</footer>
+        <footer>Bina 15 · versión {VERSION}</footer>
       </body>
     </html>
   );

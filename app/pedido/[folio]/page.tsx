@@ -45,7 +45,7 @@ export default async function Detalle({ params, searchParams }: {
         <p><b>Última actualización:</b> {fechaHora(p.actualizadoEn)}</p>
       </section>
 
-      {abierto && p.estado !== "Listo" && <p>«Marcar como Listo» cambia el estado de {p.estado} a Listo antes de entregar. Hazlo solo después de revisar el pedido.</p>}
+      {abierto && p.estado !== "Listo" && <p className="ayuda">«Marcar como Listo» cambia el estado de {p.estado} a Listo antes de entregar. Hazlo solo después de revisar el pedido.</p>}
 
       <div className="acciones">
         {p.estado === "Listo" && <Link className="boton" href={`/pedido/${p.folio}/entregar`}>Iniciar entrega</Link>}
